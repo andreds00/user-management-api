@@ -57,11 +57,11 @@ npm install
 Crie um arquivo chamado `.env` na raiz do projeto (utilize o arquivo `.env.example` como base) e preencha com as credenciais do seu banco de dados local:
 
 ```env
-DB_HOST=localhost
-DB_USER=root
+DB_HOST=
+DB_USER=
 DB_PASSWORD=
-DB_DATABASE=register_users
-DB_PORT=3306
+DB_DATABASE=
+DB_PORT=
 ```
 
 ### 4. Inicializar o Servidor
